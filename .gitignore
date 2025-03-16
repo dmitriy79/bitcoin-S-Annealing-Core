@@ -1,0 +1,54 @@
+# Python virtual environment
+venv/
+env/
+.env/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Checkpoint files (contains sensitive data)
+checkpoint.txt
+checkpoint.txt.backup
+bitcoin_search.log
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Private key and sensitive data files
+private_keys.txt
+wallet.dat
+*.key
+*.pem
+*.der
+
+# Debug logs
+*.log
+logs/
+debug/
+
+# Configuration files with sensitive data
+config_prod.json
+config_secret.json
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup 

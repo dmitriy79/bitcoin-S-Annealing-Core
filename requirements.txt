@@ -1,16 +1,7 @@
-# Multiprocessing for parallel execution
-multiprocessing-logging
+# External packages required for the project
+multiprocessing-logging==0.3.4
+ecdsa==0.18.0
+base58==2.1.1
 
-# Logging for logging utility
-logging
 
-# hashlib for cryptographic functions
-hashlib
 
-# Argparse for command-line argument parsing (usually comes with Python standard library)
-argparse
-
-# JSON for configuration (usually comes with Python standard library)
-json
-
-# You can add other relevant libraries if used

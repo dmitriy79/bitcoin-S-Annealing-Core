@@ -1,8 +1,13 @@
 {
-    "starting_key": "0x2000000000000000",
-    "max_iterations": 10000,
-    "initial_temperature": 1000,
+    "starting_key": "0xa0000000000000000",
+    "max_key": "0xaffffffffffffffff",
+    "max_iterations": 20000000000,
+    "initial_temperature": 100.0,
     "checkpoint_interval": 1000,
-    "high_energy_threshold": 1000,
-    "significant_energy_drop": 50
+    "high_energy_threshold": 80,
+    "significant_energy_drop": 5,
+    "min_temperature": 1e-5,
+    "cooling_rate": 0.95,
+    "target_address": "1MVDYgVaSN6iKKEsbzRUAYFrYJadLYZvvZ",
+    "target_hash": "e0b8a2baee1b77fc703455f39d51477451fc8cfc"
 }

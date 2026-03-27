@@ -6,7 +6,7 @@ setup(
     packages=find_packages(),
     install_requires=[
         'multiprocessing-logging==0.3.4',
-        'ecdsa==0.18.0',
+        'ecdsa==0.19.2',
         'base58==2.1.1',
     ]
 ) 
